@@ -1,0 +1,8 @@
+{
+  "name": "SquadBite",
+  "description": "Student-first transparent food ordering, real-time squad rooms, split pay, and zone-smart delivery prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
